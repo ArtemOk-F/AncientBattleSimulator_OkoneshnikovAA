@@ -1,0 +1,65 @@
+{
+    "BlueAgentBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 2499937,
+                "file_path": "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-2499937.onnx",
+                "reward": -2.966438278532969,
+                "creation_time": 1779540110.648928,
+                "auxillary_file_paths": [
+                    "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-2499937.pt"
+                ]
+            },
+            {
+                "steps": 2999945,
+                "file_path": "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-2999945.onnx",
+                "reward": -2.986730039604008,
+                "creation_time": 1779543254.381738,
+                "auxillary_file_paths": [
+                    "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-2999945.pt"
+                ]
+            },
+            {
+                "steps": 3499955,
+                "file_path": "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-3499955.onnx",
+                "reward": -2.3253553026813747,
+                "creation_time": 1779546519.2648518,
+                "auxillary_file_paths": [
+                    "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-3499955.pt"
+                ]
+            },
+            {
+                "steps": 3560381,
+                "file_path": "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-3560381.onnx",
+                "reward": -2.3228983862544683,
+                "creation_time": 1779546958.007655,
+                "auxillary_file_paths": [
+                    "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-3560381.pt"
+                ]
+            },
+            {
+                "steps": 3574887,
+                "file_path": "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-3574887.onnx",
+                "reward": -1.6534927523047742,
+                "creation_time": 1779547236.5806386,
+                "auxillary_file_paths": [
+                    "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-3574887.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3574887,
+            "file_path": "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour.onnx",
+            "reward": -1.6534927523047742,
+            "creation_time": 1779547236.5806386,
+            "auxillary_file_paths": [
+                "results\\Phalanx_Aggressive_03\\BlueAgentBehaviour\\BlueAgentBehaviour-3574887.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.7.0+cu118"
+    }
+}

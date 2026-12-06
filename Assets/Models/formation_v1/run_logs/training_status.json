@@ -1,0 +1,65 @@
+{
+    "BlueAgentFormation": {
+        "checkpoints": [
+            {
+                "steps": 2484128,
+                "file_path": "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-2484128.onnx",
+                "reward": null,
+                "creation_time": 1779819025.3332882,
+                "auxillary_file_paths": [
+                    "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-2484128.pt"
+                ]
+            },
+            {
+                "steps": 2499988,
+                "file_path": "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-2499988.onnx",
+                "reward": 13.308637236477807,
+                "creation_time": 1780219711.1391907,
+                "auxillary_file_paths": [
+                    "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-2499988.pt"
+                ]
+            },
+            {
+                "steps": 2999968,
+                "file_path": "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-2999968.onnx",
+                "reward": 13.100007307198313,
+                "creation_time": 1780220431.055957,
+                "auxillary_file_paths": [
+                    "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-2999968.pt"
+                ]
+            },
+            {
+                "steps": 3499952,
+                "file_path": "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-3499952.onnx",
+                "reward": null,
+                "creation_time": 1780221173.4662762,
+                "auxillary_file_paths": [
+                    "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-3499952.pt"
+                ]
+            },
+            {
+                "steps": 3903748,
+                "file_path": "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-3903748.onnx",
+                "reward": null,
+                "creation_time": 1780221822.8611035,
+                "auxillary_file_paths": [
+                    "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-3903748.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3903748,
+            "file_path": "results\\formation_v1\\BlueAgentFormation.onnx",
+            "reward": null,
+            "creation_time": 1780221822.8611035,
+            "auxillary_file_paths": [
+                "results\\formation_v1\\BlueAgentFormation\\BlueAgentFormation-3903748.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.7.0+cu118"
+    }
+}

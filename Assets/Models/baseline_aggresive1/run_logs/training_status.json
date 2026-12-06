@@ -1,0 +1,29 @@
+{
+    "BlueAgentBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 6512,
+                "file_path": "results\\baseline_aggresive1\\BlueAgentBehaviour\\BlueAgentBehaviour-6512.onnx",
+                "reward": -6.342244070151756,
+                "creation_time": 1779802696.9883935,
+                "auxillary_file_paths": [
+                    "results\\baseline_aggresive1\\BlueAgentBehaviour\\BlueAgentBehaviour-6512.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 6512,
+            "file_path": "results\\baseline_aggresive1\\BlueAgentBehaviour.onnx",
+            "reward": -6.342244070151756,
+            "creation_time": 1779802696.9883935,
+            "auxillary_file_paths": [
+                "results\\baseline_aggresive1\\BlueAgentBehaviour\\BlueAgentBehaviour-6512.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.7.0+cu118"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "BlueAgentFormation": {
+        "checkpoints": [
+            {
+                "steps": 499952,
+                "file_path": "results\\formation_v3\\BlueAgentFormation\\BlueAgentFormation-499952.onnx",
+                "reward": -115.68511748313904,
+                "creation_time": 1779892868.5187638,
+                "auxillary_file_paths": [
+                    "results\\formation_v3\\BlueAgentFormation\\BlueAgentFormation-499952.pt"
+                ]
+            },
+            {
+                "steps": 680116,
+                "file_path": "results\\formation_v3\\BlueAgentFormation\\BlueAgentFormation-680116.onnx",
+                "reward": -117.41501104831696,
+                "creation_time": 1779893551.1311772,
+                "auxillary_file_paths": [
+                    "results\\formation_v3\\BlueAgentFormation\\BlueAgentFormation-680116.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 680116,
+            "file_path": "results\\formation_v3\\BlueAgentFormation.onnx",
+            "reward": -117.41501104831696,
+            "creation_time": 1779893551.1311772,
+            "auxillary_file_paths": [
+                "results\\formation_v3\\BlueAgentFormation\\BlueAgentFormation-680116.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.7.0+cu118"
+    }
+}

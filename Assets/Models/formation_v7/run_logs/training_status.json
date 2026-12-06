@@ -1,0 +1,29 @@
+{
+    "BlueAgentFormation": {
+        "checkpoints": [
+            {
+                "steps": 329208,
+                "file_path": "results\\formation_v7\\BlueAgentFormation\\BlueAgentFormation-329208.onnx",
+                "reward": 172.12836041674018,
+                "creation_time": 1780586463.1113174,
+                "auxillary_file_paths": [
+                    "results\\formation_v7\\BlueAgentFormation\\BlueAgentFormation-329208.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 329208,
+            "file_path": "results\\formation_v7\\BlueAgentFormation.onnx",
+            "reward": 172.12836041674018,
+            "creation_time": 1780586463.1113174,
+            "auxillary_file_paths": [
+                "results\\formation_v7\\BlueAgentFormation\\BlueAgentFormation-329208.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.7.0+cu118"
+    }
+}

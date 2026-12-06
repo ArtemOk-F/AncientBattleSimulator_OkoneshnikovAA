@@ -1,0 +1,29 @@
+{
+    "BlueAgentBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 67736,
+                "file_path": "results\\Phalanx_Aggressive_04\\BlueAgentBehaviour\\BlueAgentBehaviour-67736.onnx",
+                "reward": -5.631508624269848,
+                "creation_time": 1779547714.833838,
+                "auxillary_file_paths": [
+                    "results\\Phalanx_Aggressive_04\\BlueAgentBehaviour\\BlueAgentBehaviour-67736.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 67736,
+            "file_path": "results\\Phalanx_Aggressive_04\\BlueAgentBehaviour.onnx",
+            "reward": -5.631508624269848,
+            "creation_time": 1779547714.833838,
+            "auxillary_file_paths": [
+                "results\\Phalanx_Aggressive_04\\BlueAgentBehaviour\\BlueAgentBehaviour-67736.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.7.0+cu118"
+    }
+}

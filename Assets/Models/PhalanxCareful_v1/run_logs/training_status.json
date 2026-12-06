@@ -1,0 +1,111 @@
+{
+    "BlueAgentPhalanxCareful": {
+        "checkpoints": [
+            {
+                "steps": 5999957,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-5999957.onnx",
+                "reward": 13.689250738918782,
+                "creation_time": 1780790986.8966851,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-5999957.pt"
+                ]
+            },
+            {
+                "steps": 6499946,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-6499946.onnx",
+                "reward": null,
+                "creation_time": 1780791700.6584601,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-6499946.pt"
+                ]
+            },
+            {
+                "steps": 6999955,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-6999955.onnx",
+                "reward": 8.961409879848361,
+                "creation_time": 1780792411.3213851,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-6999955.pt"
+                ]
+            },
+            {
+                "steps": 7499954,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-7499954.onnx",
+                "reward": null,
+                "creation_time": 1780793125.155026,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-7499954.pt"
+                ]
+            },
+            {
+                "steps": 7999953,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-7999953.onnx",
+                "reward": 7.78718224465847,
+                "creation_time": 1780793834.8657138,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-7999953.pt"
+                ]
+            },
+            {
+                "steps": 8499952,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-8499952.onnx",
+                "reward": 5.162156272679567,
+                "creation_time": 1780794544.5551438,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-8499952.pt"
+                ]
+            },
+            {
+                "steps": 8999951,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-8999951.onnx",
+                "reward": 4.128145916666836,
+                "creation_time": 1780795262.2728012,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-8999951.pt"
+                ]
+            },
+            {
+                "steps": 9499872,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-9499872.onnx",
+                "reward": 4.280171763151884,
+                "creation_time": 1780795974.7545931,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-9499872.pt"
+                ]
+            },
+            {
+                "steps": 9999999,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-9999999.onnx",
+                "reward": 5.156250077486038,
+                "creation_time": 1780796692.0548687,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-9999999.pt"
+                ]
+            },
+            {
+                "steps": 10001535,
+                "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-10001535.onnx",
+                "reward": 5.156250077486038,
+                "creation_time": 1780796692.2416842,
+                "auxillary_file_paths": [
+                    "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-10001535.pt"
+                ]
+            }
+        ],
+        "elo": 2489.7349932145617,
+        "final_checkpoint": {
+            "steps": 10001535,
+            "file_path": "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful.onnx",
+            "reward": 5.156250077486038,
+            "creation_time": 1780796692.2416842,
+            "auxillary_file_paths": [
+                "results\\PhalanxCareful_v1\\BlueAgentPhalanxCareful\\BlueAgentPhalanxCareful-10001535.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.7.0+cu118"
+    }
+}

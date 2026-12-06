@@ -1,0 +1,65 @@
+{
+    "BlueAgentBehaviour": {
+        "checkpoints": [
+            {
+                "steps": 1499970,
+                "file_path": "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-1499970.onnx",
+                "reward": -0.22245371341705322,
+                "creation_time": 1780232082.6231272,
+                "auxillary_file_paths": [
+                    "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-1499970.pt"
+                ]
+            },
+            {
+                "steps": 1999900,
+                "file_path": "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-1999900.onnx",
+                "reward": -0.8988999456931384,
+                "creation_time": 1780234212.548962,
+                "auxillary_file_paths": [
+                    "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-1999900.pt"
+                ]
+            },
+            {
+                "steps": 2499906,
+                "file_path": "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-2499906.onnx",
+                "reward": 0.00394701705852025,
+                "creation_time": 1780236335.979982,
+                "auxillary_file_paths": [
+                    "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-2499906.pt"
+                ]
+            },
+            {
+                "steps": 2999875,
+                "file_path": "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-2999875.onnx",
+                "reward": -0.21971970796585083,
+                "creation_time": 1780238389.6264672,
+                "auxillary_file_paths": [
+                    "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-2999875.pt"
+                ]
+            },
+            {
+                "steps": 3156939,
+                "file_path": "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-3156939.onnx",
+                "reward": -0.00039367507333340853,
+                "creation_time": 1780239021.6430495,
+                "auxillary_file_paths": [
+                    "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-3156939.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3156939,
+            "file_path": "results\\baseline_aggresive2\\BlueAgentBehaviour.onnx",
+            "reward": -0.00039367507333340853,
+            "creation_time": 1780239021.6430495,
+            "auxillary_file_paths": [
+                "results\\baseline_aggresive2\\BlueAgentBehaviour\\BlueAgentBehaviour-3156939.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.7.0+cu118"
+    }
+}
